@@ -1,3 +1,5 @@
+> **About this fork.** This is a fork of [Piebald-AI/awesome-gemini-cli-extensions](https://github.com/Piebald-AI/awesome-gemini-cli-extensions). Upstream is canonical; use it for the current list. This fork adds only repository docs and CI settings. Contact: tanner@kodros.ai.
+
 # Awesome Gemini CLI Extensions
 
 [**Gemini CLI**](https://github.com/google-gemini/gemini-cli) has a feature called "extensions" which lets you bundle custom prompts, GEMINI.md files, commands, and even themes, in a Git repository, that you can install via the `gemini extension install <url>` command.
